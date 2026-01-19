@@ -1,0 +1,148 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f6f8;
+}
+
+header {
+     background-image:linear-gradient(To top,aqua,blue);
+    padding: 15px;
+}
+
+.container {
+    display: flex;
+}
+
+.sidebar {
+    width: 220px;
+    background: white;
+    color: yellow;
+    padding: 10px;
+}
+
+h2 {
+    font-size: 40px;
+    font-weight: bold;
+    color: rgba(255, 255, 0, 1.00);
+    text-align: center;
+    text-shadow: 3px 3px 5px rgba(255, 0, 0, 1.00);
+}
+
+.menu-title {
+    cursor: pointer;
+    padding: 10px;
+    background: grey;
+    margin-top: 5px;
+}
+
+.submenu {
+    display: none;
+    padding-left: 15px;
+}
+
+.submenu a {
+    display: block;
+    color: red;
+    padding: 5px 0;
+    text-decoration: none;
+}
+
+.content {
+    flex: 1;
+    padding: 20px;
+}
+
+#box {
+    background: grey;
+    padding: 15px;
+    margin-top: 10px;
+    display: none;
+}
+
+if {
+    padding-top: 8px;
+}
+
+button {
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.tabs {
+    margin-top: 20px;
+}
+
+.tab-buttons button {
+    margin-right: 5px;
+}
+
+.tab-content {
+    display: none;
+    background-image:linear-gradient(To top,red,orange);
+    padding: 15px;
+    border: 1px solid aqua;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+/* Reset menu */
+.navbar {
+    background-color: #0d6efd;
+    padding: 0 20px;
+    border: none;
+    min-height: 50px;
+}
+
+/* UL */
+.navbar-nav {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* LI nằm ngang */
+.navbar-nav > li {
+    float: left;
+}
+
+/* Link */
+.navbar-nav > li > a {
+    display: block;
+    padding: 15px 20px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hover */
+.navbar-nav > li > a:hover {
+    background-color: rgba(255,255,255,0.2);
+}
+
+/* Active */
+.navbar-nav > .active > a {
+    background-color: rgba(0,0,0,0.3);
+}
+
+/* Menu phải */
+.navbar-right {
+    float: right;
+}
+
+/* Nút đăng ký */
+.navbar-right > li > a {
+    background-color: #ffc107;
+    color: #000;
+    border-radius: 25px;
+    margin-top: 8px;
+    padding: 8px 18px;
+}
+
+/* Clear float */
+.navbar::after {
+    content: "";
+    display: block;
+    clear: both;
+}
